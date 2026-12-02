@@ -37,13 +37,25 @@ export default function SponsorWall({ data }: { data: SponsorsData }) {
                   className="flex items-center justify-center rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_15px_35px_rgba(0,0,0,0.25)]"
                 >
                   {sponsor.logo ? (
-                    <Image
-                      src={withBasePath(sponsor.logo)}
-                      alt={sponsor.name}
-                      width={220}
-                      height={120}
-                      className="h-20 w-auto object-contain"
-                    />
+                    sponsor.url ? (
+                      <a href={sponsor.url} aria-label={`Email ${sponsor.name}`}>
+                        <Image
+                          src={withBasePath(sponsor.logo)}
+                          alt={sponsor.name}
+                          width={220}
+                          height={120}
+                          className="h-20 w-auto object-contain"
+                        />
+                      </a>
+                    ) : (
+                      <Image
+                        src={withBasePath(sponsor.logo)}
+                        alt={sponsor.name}
+                        width={220}
+                        height={120}
+                        className="h-20 w-auto object-contain"
+                      />
+                    )
                   ) : (
                     <span className="text-sm font-semibold text-slate-900">{sponsor.name}</span>
                   )}

@@ -89,7 +89,13 @@
         "Company name/logo displayed on team website (X-small)",
         "Thank-you email"
       ],
-      "sponsors": []
+      "sponsors": [
+        {
+          "name": "Reef Controls",
+          "logo": "/images/sponsors/reef-controls.png",
+          "url": "mailto:tom@reefcontrolsllc.com"
+        }
+      ]
     }
   ]
 }
