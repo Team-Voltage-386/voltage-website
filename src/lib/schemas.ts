@@ -108,7 +108,7 @@ export const sponsorTierSchema = z.object({
     z.object({
       name: z.string(),
       logo: z.string().optional(),
-      url: httpUrlField.optional()
+        url: ctaLinkField.optional()
     })
   )
 });
